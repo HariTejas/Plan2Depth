@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.venv/
+.env
+.analysis-cache/
+env-template-backup/
+__pycache__/
+.pytest_cache/
+*.log
+test-results/
